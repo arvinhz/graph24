@@ -1,8 +1,46 @@
 # Graph24
 
-How much does feedback improve a language model’s ability to solve the Game of 24, and what does each additional correct answer cost? Graph24 runs four inference policies and an exhaustive search on identical puzzles. Every submission is graded with exact arithmetic.
+**A Game of 24 benchmark for LLM reasoning and agentic workflows with LangGraph.**
 
-Graph24 is source-available for non-commercial academic research, teaching, and scholarly study. Commercial and other uses require written permission. See the [license](LICENSE).
+Graph24 compares four language-model workflows with an exact search algorithm across all 495 four-digit puzzles. Each puzzle asks the solver to make 24 using every supplied digit exactly once.
+
+The research question is how much self-reflection, arithmetic feedback and retries improve reasoning accuracy, and what those improvements cost in tokens and execution time. The implementation uses Python, LangGraph and the OpenAI Responses API.
+
+[Full benchmark report](results/full/report.md) · [Results CSV](results/full/summary.csv) · [Installation](#installation) · [License](LICENSE)
+
+## Measured results
+
+Using the pinned `gpt-4.1-mini-2025-04-14` model, verifier-guided iteration raised final accuracy from **6.26% to 12.73%** relative to direct inference. The iterative graph got 35 puzzles right that direct inference missed and missed three that direct inference got right. Among the two-call policies, providing arithmetic feedback yielded 54 correct final answers, compared with 35 for self-reflection. [Full report with five figures](results/full/report.md) · [Machine-readable summary](results/full/summary.csv)
+
+| Method | First correct | Final correct | Final accuracy | Mean submissions | Mean latency | Est. USD |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Direct LLM | 31 | 31 | 6.26% | 1.00 | 0.572 s | 0.028793 |
+| Self-reflection | 32 | 35 | 7.07% | 2.00 | 1.414 s | 0.080508 |
+| Verifier tool | 35 | 54 | 10.91% | 2.00 | 1.220 s | 0.072486 |
+| Iterative graph | 29 | 63 | 12.73% | 3.75 | 2.478 s | 0.170000 |
+| Exhaustive search | 495 | 495 | 100.00% | 1.00 | 0.0028 s | 0 |
+
+### Accuracy
+
+![Final accuracy on all 495 puzzles](results/full/figures/accuracy.png)
+
+### Cost and latency
+
+| Accuracy versus API cost | Accuracy versus execution latency |
+| --- | --- |
+| ![Accuracy versus API cost](results/full/figures/accuracy_cost.png) | ![Accuracy versus execution latency](results/full/figures/accuracy_latency.png) |
+
+### Iterations and failures
+
+| Accuracy by submission | Final failure categories |
+| --- | --- |
+| ![Performance across iterations](results/full/figures/iterations.png) | ![Final failure distribution](results/full/figures/failures.png) |
+
+Download the vector figures for research use. [Accuracy](results/full/figures/accuracy.pdf) · [Cost](results/full/figures/accuracy_cost.pdf) · [Latency](results/full/figures/accuracy_latency.pdf) · [Iterations](results/full/figures/iterations.pdf) · [Failures](results/full/figures/failures.pdf)
+
+The iterative graph recovered 34 of its own 466 initially incorrect answers. Its most frequent final failure was using the wrong digits or multiplicities (338 puzzles). It identified just one of the 91 impossible puzzles. Exact search returned 404 verified expressions and correctly classified all 91 impossible cases.
+
+The study recorded 4,332 model responses, 541,941 input tokens, 84,382 output tokens and **$0.351788 estimated API cost**. Measured policy execution totaled 46.9 minutes, including the pilot. An API timeout interrupted collection after 313 complete puzzles. The run resumed from its local journal. The duration excludes the interruption and the cost covers responses with recorded usage. [Submission history](results/full/attempts.csv) · [Full trial data](results/full/trials.json)
 
 ## The experiment
 
@@ -19,24 +57,6 @@ For example, `8/(3-8/3)` solves `3, 3, 8, 8`. Scoring with rational numbers pres
 | Exhaustive search | Exact rational pair reductions over the four digits | 0 |
 
 Self-reflection and the verifier tool have the same two-call budget. Both submit a second answer even when the first succeeds. This permits measuring regressions as well as repairs. The iterative policy stops on the first verified expression or after four submissions. Only the post-run grader can certify an impossibility claim.
-
-## Measured results
-
-Across all 495 puzzles, verifier-guided iteration raised final accuracy from **6.26% to 12.73%** relative to direct inference. The iterative graph got 35 puzzles right that direct inference missed and missed three that direct inference got right. Among the two-call policies, providing arithmetic feedback yielded 54 correct final answers, compared with 35 for self-reflection. [Full report with five figures](results/full/report.md) · [Machine-readable summary](results/full/summary.csv)
-
-| Method | First correct | Final correct | Final accuracy | Mean submissions | Mean latency | Est. USD |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Direct LLM | 31 | 31 | 6.26% | 1.00 | 0.572 s | 0.028793 |
-| Self-reflection | 32 | 35 | 7.07% | 2.00 | 1.414 s | 0.080508 |
-| Verifier tool | 35 | 54 | 10.91% | 2.00 | 1.220 s | 0.072486 |
-| Iterative graph | 29 | 63 | 12.73% | 3.75 | 2.478 s | 0.170000 |
-| Exhaustive search | 495 | 495 | 100.00% | 1.00 | 0.0028 s | 0 |
-
-![Final accuracy on all 495 puzzles](results/full/figures/accuracy.png)
-
-The iterative graph recovered 34 of its own 466 initially incorrect answers. Its most frequent final failure was using the wrong digits or multiplicities (338 puzzles). It identified just one of the 91 impossible puzzles. Exact search returned 404 verified expressions and correctly classified all 91 impossible cases.
-
-The study recorded 4,332 model responses, 541,941 input tokens, 84,382 output tokens and **$0.351788 estimated API cost**. Measured policy execution totaled 46.9 minutes, including the pilot. An API timeout interrupted collection after 313 complete puzzles. The run resumed from its local journal. The duration excludes the interruption and the cost covers responses with recorded usage. [Submission history](results/full/attempts.csv) · [Full trial data](results/full/trials.json)
 
 ### Five-puzzle pilot
 
@@ -180,3 +200,7 @@ The full population is a census of this digit domain. One inference per policy p
 A verifier can reject an expression cheaply, while proving impossibility requires search. Consequently the iterative method spends its full budget on impossible puzzles. The fixed-budget reflection and tool policies isolate the source of second-pass feedback more closely than comparisons with the adaptive iterative policy. A difference against direct inference includes the effect of spending extra calls. Game of 24 tests exact symbolic reasoning over a small finite space, and a language model may previously have encountered these puzzles.
 
 Game of 24 also appears in research on language-model search. Work on self-refinement motivates testing whether a second pass helps when the model supplies its own feedback. Graph24’s comparisons use the policies and denominators defined here. [Yao et al., Tree of Thoughts](https://arxiv.org/abs/2305.10601) · [Madaan et al., Self-Refine](https://arxiv.org/abs/2303.17651)
+
+## License
+
+Graph24 is source-available for non-commercial academic research, teaching, and scholarly study. Commercial and other uses require written permission. See the [license](LICENSE).
