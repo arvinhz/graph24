@@ -1,0 +1,14 @@
+{
+  "model": "gpt-4.1-mini-2025-04-14",
+  "population": 495,
+  "matched_puzzles_measured": 495,
+  "basis": "observed means by method and solvability, weighted to the population",
+  "observed_matched_cost_usd": 0.35178760000000003,
+  "projected_full_usd": 0.351788,
+  "projected_additional_usd": 0.0,
+  "remaining_calls_at_most": 0,
+  "high_use_additional_usd": 0.0,
+  "high_use_assumptions": "All remaining calls use 512 uncached input and 128 output tokens each. Actual charges depend on usage.",
+  "planning_assumptions": "Each puzzle uses 1 direct, 2 reflection, 2 tool and 3 iterative calls. Each call uses 220 uncached input and up to 60 output tokens.",
+  "price_source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini"
+}

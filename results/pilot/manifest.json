@@ -1,0 +1,41 @@
+{
+  "protocol_sha256": "199c3304097e4794302aa4e49b34d206f75c116639042c2e85d66604c95ecc10",
+  "seed": 24,
+  "population": 495,
+  "methods": [
+    "direct",
+    "reflection",
+    "tool",
+    "iterative",
+    "search"
+  ],
+  "settings": {
+    "model": "gpt-4.1-mini-2025-04-14",
+    "rates": {
+      "input": 0.4,
+      "cached_input": 0.1,
+      "output": 1.6
+    },
+    "temperature": 0.0,
+    "max_output_tokens": 128,
+    "price_source": "https://developers.openai.com/api/docs/models/gpt-4.1-mini"
+  },
+  "python": "3.12.11",
+  "packages": {
+    "graph24": "0.1.0",
+    "langgraph": "1.3.3",
+    "openai": "3.69.1"
+  },
+  "size": 5,
+  "puzzle_order": [
+    "3578",
+    "2778",
+    "2589",
+    "5779",
+    "1124"
+  ],
+  "invocation_started_utc": "2026-12-15T23:42:42.401992+00:00",
+  "exported_utc": "2026-12-15T23:43:08.463189+00:00",
+  "platform": "Darwin arm64",
+  "completed_trials": 25
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "method": "search",
+    "n": 495,
+    "final_correct": 495,
+    "accuracy": 1,
+    "first_attempt_success_rate": 1,
+    "initial_misses_retried": 0,
+    "retry_recoveries": 0,
+    "retry_recovery_rate": null,
+    "first_to_final_regressions": 0,
+    "solvable_n": 404,
+    "solvable_accuracy": 1,
+    "unsolvable_n": 91,
+    "unsolvable_accuracy": 1,
+    "avg_iterations": 1,
+    "mean_latency_s": 0.001107531055958584,
+    "median_latency_s": 0.00030729197897017,
+    "api_calls": 0,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "paired_wins_vs_direct": null,
+    "paired_losses_vs_direct": null,
+    "accuracy_delta_vs_direct": null,
+    "final_failures": {}
+  }
+]

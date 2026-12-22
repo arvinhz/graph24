@@ -1,0 +1,1174 @@
+[
+  {
+    "puzzle_id": "3578",
+    "digits": [
+      3,
+      5,
+      7,
+      8
+    ],
+    "method": "direct",
+    "solvable": true,
+    "answer": "(8-5)*(7-3)",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 1,
+    "api_calls": 1,
+    "latency_s": 1.808812667033635,
+    "failure_category": "wrong_value",
+    "input_tokens": 90,
+    "cached_input_tokens": 0,
+    "output_tokens": 10,
+    "estimated_cost_usd": 5.2e-05,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(8-5)*(7-3)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 10,
+        "latency_s": 1.8057629170361906,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 5.2e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "3578",
+    "digits": [
+      3,
+      5,
+      7,
+      8
+    ],
+    "method": "search",
+    "solvable": true,
+    "answer": "((3*7)-(5-8))",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 1,
+    "api_calls": 0,
+    "latency_s": 0.0008713749703019857,
+    "failure_category": null,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "((3*7)-(5-8))",
+        "status": "completed",
+        "model": "local-search",
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 0.0008713749703019857,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 0.0
+      }
+    ]
+  },
+  {
+    "puzzle_id": "3578",
+    "digits": [
+      3,
+      5,
+      7,
+      8
+    ],
+    "method": "iterative",
+    "solvable": true,
+    "answer": "(8 - 5) * (7 - 3)",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 4,
+    "api_calls": 4,
+    "latency_s": 2.6714098339434713,
+    "failure_category": "wrong_value",
+    "input_tokens": 597,
+    "cached_input_tokens": 0,
+    "output_tokens": 62,
+    "estimated_cost_usd": 0.00033800000000000003,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(8 - 5) * (7 + 3)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.8551301250699908,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 5.84e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(8 / (7 - 5)) * (3 + 5)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 137,
+        "cached_input_tokens": 0,
+        "output_tokens": 17,
+        "latency_s": 0.541830041911453,
+        "correct": false,
+        "failure_category": "wrong_digits",
+        "estimated_cost_usd": 8.2e-05
+      },
+      {
+        "iteration": 3,
+        "answer": "(8 - (7 - 5)) * (3 + 5)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 169,
+        "cached_input_tokens": 0,
+        "output_tokens": 17,
+        "latency_s": 0.7886250419542193,
+        "correct": false,
+        "failure_category": "wrong_digits",
+        "estimated_cost_usd": 9.480000000000001e-05
+      },
+      {
+        "iteration": 4,
+        "answer": "(8 - 5) * (7 - 3)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 201,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.47246737498790026,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 0.0001028
+      }
+    ]
+  },
+  {
+    "puzzle_id": "3578",
+    "digits": [
+      3,
+      5,
+      7,
+      8
+    ],
+    "method": "tool",
+    "solvable": true,
+    "answer": "(8/(5-(7/3)))",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 1.2190805419813842,
+    "failure_category": "wrong_value",
+    "input_tokens": 223,
+    "cached_input_tokens": 0,
+    "output_tokens": 20,
+    "estimated_cost_usd": 0.00012119999999999999,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(8-5)*(7-3)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 10,
+        "latency_s": 0.38818695791997015,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 5.2e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(8/(5-(7/3)))",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 133,
+        "cached_input_tokens": 0,
+        "output_tokens": 10,
+        "latency_s": 0.8254665000131354,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 6.92e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "3578",
+    "digits": [
+      3,
+      5,
+      7,
+      8
+    ],
+    "method": "reflection",
+    "solvable": true,
+    "answer": "(8-5)*(7-3)",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 0.9330868339166045,
+    "failure_category": "wrong_value",
+    "input_tokens": 208,
+    "cached_input_tokens": 0,
+    "output_tokens": 20,
+    "estimated_cost_usd": 0.00011520000000000001,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(8-5)*(7-3)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 10,
+        "latency_s": 0.5055624159285799,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 5.2e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(8-5)*(7-3)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 118,
+        "cached_input_tokens": 0,
+        "output_tokens": 10,
+        "latency_s": 0.41874925000593066,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 6.32e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2778",
+    "digits": [
+      2,
+      7,
+      7,
+      8
+    ],
+    "method": "tool",
+    "solvable": true,
+    "answer": "(7 - (8 / 7)) * 2 * 7",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 1.7735744159435853,
+    "failure_category": "wrong_digits",
+    "input_tokens": 225,
+    "cached_input_tokens": 0,
+    "output_tokens": 29,
+    "estimated_cost_usd": 0.0001364,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(7 - (8 / 7)) * 8",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 1.0735813750652596,
+        "correct": false,
+        "failure_category": "wrong_digits",
+        "estimated_cost_usd": 5.68e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(7 - (8 / 7)) * 2 * 7",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 135,
+        "cached_input_tokens": 0,
+        "output_tokens": 16,
+        "latency_s": 0.6952905830694363,
+        "correct": false,
+        "failure_category": "wrong_digits",
+        "estimated_cost_usd": 7.96e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2778",
+    "digits": [
+      2,
+      7,
+      7,
+      8
+    ],
+    "method": "iterative",
+    "solvable": true,
+    "answer": "(7 - (8 / 7)) * (2 + 7)",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 4,
+    "api_calls": 4,
+    "latency_s": 3.027320291963406,
+    "failure_category": "wrong_digits",
+    "input_tokens": 605,
+    "cached_input_tokens": 0,
+    "output_tokens": 60,
+    "estimated_cost_usd": 0.00033800000000000003,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(7 - (8 / 7)) * 2",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.7364170420914888,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 5.68e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(8 / (7 - (7 / 2)))",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 139,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 1.0787167919334024,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 7.64e-05
+      },
+      {
+        "iteration": 3,
+        "answer": "(7 - (8 / 7)) * (7 - 2)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 172,
+        "cached_input_tokens": 0,
+        "output_tokens": 17,
+        "latency_s": 0.5861325409496203,
+        "correct": false,
+        "failure_category": "wrong_digits",
+        "estimated_cost_usd": 9.6e-05
+      },
+      {
+        "iteration": 4,
+        "answer": "(7 - (8 / 7)) * (2 + 7)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 204,
+        "cached_input_tokens": 0,
+        "output_tokens": 17,
+        "latency_s": 0.612624500063248,
+        "correct": false,
+        "failure_category": "wrong_digits",
+        "estimated_cost_usd": 0.00010880000000000002
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2778",
+    "digits": [
+      2,
+      7,
+      7,
+      8
+    ],
+    "method": "reflection",
+    "solvable": true,
+    "answer": "(7 - (8 / 7)) * 2 uses digits 7, 8, 7, 2 exactly once each and equals (7 - 1.142857...) * 2 = 5.857142... * 2 = 11.714285..., not 24. So this is incorrect.\n\nTry another approach:\n\n(8 / (7 - (7 / 2))) = ?\n\nCalculate denominator: 7 - (7 / 2) = 7 - 3.5 = 3.5\n\nThen 8 / 3.5 = 2.2857..., no",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 2.2688709169160575,
+    "failure_category": "incomplete",
+    "input_tokens": 211,
+    "cached_input_tokens": 0,
+    "output_tokens": 141,
+    "estimated_cost_usd": 0.00031000000000000005,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(7 - (8 / 7)) * 2",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.597714375006035,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 5.68e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(7 - (8 / 7)) * 2 uses digits 7, 8, 7, 2 exactly once each and equals (7 - 1.142857...) * 2 = 5.857142... * 2 = 11.714285..., not 24. So this is incorrect.\n\nTry another approach:\n\n(8 / (7 - (7 / 2))) = ?\n\nCalculate denominator: 7 - (7 / 2) = 7 - 3.5 = 3.5\n\nThen 8 / 3.5 = 2.2857..., no",
+        "status": "incomplete",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 121,
+        "cached_input_tokens": 0,
+        "output_tokens": 128,
+        "latency_s": 1.6657903330633417,
+        "correct": false,
+        "failure_category": "incomplete",
+        "estimated_cost_usd": 0.00025320000000000003
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2778",
+    "digits": [
+      2,
+      7,
+      7,
+      8
+    ],
+    "method": "search",
+    "solvable": true,
+    "answer": "((2+7)+(7+8))",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 1,
+    "api_calls": 0,
+    "latency_s": 4.629208706319332e-05,
+    "failure_category": null,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "((2+7)+(7+8))",
+        "status": "completed",
+        "model": "local-search",
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 4.629208706319332e-05,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 0.0
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2778",
+    "digits": [
+      2,
+      7,
+      7,
+      8
+    ],
+    "method": "direct",
+    "solvable": true,
+    "answer": "(7 - (8 / 7)) * 4",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 1,
+    "api_calls": 1,
+    "latency_s": 0.9075992499710992,
+    "failure_category": "wrong_digits",
+    "input_tokens": 90,
+    "cached_input_tokens": 0,
+    "output_tokens": 13,
+    "estimated_cost_usd": 5.68e-05,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(7 - (8 / 7)) * 4",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.904904583003372,
+        "correct": false,
+        "failure_category": "wrong_digits",
+        "estimated_cost_usd": 5.68e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2589",
+    "digits": [
+      2,
+      5,
+      8,
+      9
+    ],
+    "method": "search",
+    "solvable": true,
+    "answer": "((2+5)+(8+9))",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 1,
+    "api_calls": 0,
+    "latency_s": 7.200008258223534e-05,
+    "failure_category": null,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "((2+5)+(8+9))",
+        "status": "completed",
+        "model": "local-search",
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 7.200008258223534e-05,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 0.0
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2589",
+    "digits": [
+      2,
+      5,
+      8,
+      9
+    ],
+    "method": "reflection",
+    "solvable": true,
+    "answer": "(9 - 5) * (8 - 2)",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 1.2562489999691024,
+    "failure_category": null,
+    "input_tokens": 212,
+    "cached_input_tokens": 0,
+    "output_tokens": 28,
+    "estimated_cost_usd": 0.0001296,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(9 - 5) * (8 - 2)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.48950599995441735,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 5.84e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(9 - 5) * (8 - 2)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 122,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.7618098749080673,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 7.120000000000001e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2589",
+    "digits": [
+      2,
+      5,
+      8,
+      9
+    ],
+    "method": "direct",
+    "solvable": true,
+    "answer": "(9 - 5) * (8 - 2)",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 1,
+    "api_calls": 1,
+    "latency_s": 0.4644065839238465,
+    "failure_category": null,
+    "input_tokens": 90,
+    "cached_input_tokens": 0,
+    "output_tokens": 14,
+    "estimated_cost_usd": 5.84e-05,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(9 - 5) * (8 - 2)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.46164074994158,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 5.84e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2589",
+    "digits": [
+      2,
+      5,
+      8,
+      9
+    ],
+    "method": "tool",
+    "solvable": true,
+    "answer": "(9 - 5) * (8 - 2)",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 1.1717360840411857,
+    "failure_category": null,
+    "input_tokens": 226,
+    "cached_input_tokens": 0,
+    "output_tokens": 28,
+    "estimated_cost_usd": 0.0001352,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(9 - 5) * (8 - 2)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.5644450829131529,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 5.84e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(9 - 5) * (8 - 2)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 136,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.5978936669416726,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 7.680000000000001e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "2589",
+    "digits": [
+      2,
+      5,
+      8,
+      9
+    ],
+    "method": "iterative",
+    "solvable": true,
+    "answer": "(9 - 5) * (8 - 2)",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 1,
+    "api_calls": 1,
+    "latency_s": 0.4962278329767287,
+    "failure_category": null,
+    "input_tokens": 90,
+    "cached_input_tokens": 0,
+    "output_tokens": 14,
+    "estimated_cost_usd": 5.84e-05,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(9 - 5) * (8 - 2)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.4867241670144722,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 5.84e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "5779",
+    "digits": [
+      5,
+      7,
+      7,
+      9
+    ],
+    "method": "reflection",
+    "solvable": true,
+    "answer": "(9 - 7) * (7 + 5)",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 0.9968885419657454,
+    "failure_category": null,
+    "input_tokens": 212,
+    "cached_input_tokens": 0,
+    "output_tokens": 28,
+    "estimated_cost_usd": 0.0001296,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(9 - 7) * (7 + 5)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.46695308410562575,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 5.84e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(9 - 7) * (7 + 5)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 122,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.5247110410127789,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 7.120000000000001e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "5779",
+    "digits": [
+      5,
+      7,
+      7,
+      9
+    ],
+    "method": "search",
+    "solvable": true,
+    "answer": "((5+7)*(9-7))",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 1,
+    "api_calls": 0,
+    "latency_s": 7.595797069370747e-05,
+    "failure_category": null,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "((5+7)*(9-7))",
+        "status": "completed",
+        "model": "local-search",
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 7.595797069370747e-05,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 0.0
+      }
+    ]
+  },
+  {
+    "puzzle_id": "5779",
+    "digits": [
+      5,
+      7,
+      7,
+      9
+    ],
+    "method": "tool",
+    "solvable": true,
+    "answer": "(9 - 7) * (7 + 5)",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 0.9257217909907922,
+    "failure_category": null,
+    "input_tokens": 226,
+    "cached_input_tokens": 0,
+    "output_tokens": 28,
+    "estimated_cost_usd": 0.0001352,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(9 - 7) * (7 + 5)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.46554829203523695,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 5.84e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(9 - 7) * (7 + 5)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 136,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.4546085000038147,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 7.680000000000001e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "5779",
+    "digits": [
+      5,
+      7,
+      7,
+      9
+    ],
+    "method": "direct",
+    "solvable": true,
+    "answer": "(9 - 7) * (7 + 5)",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 1,
+    "api_calls": 1,
+    "latency_s": 0.5175512080313638,
+    "failure_category": null,
+    "input_tokens": 90,
+    "cached_input_tokens": 0,
+    "output_tokens": 14,
+    "estimated_cost_usd": 5.84e-05,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(9 - 7) * (7 + 5)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.5146014579804614,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 5.84e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "5779",
+    "digits": [
+      5,
+      7,
+      7,
+      9
+    ],
+    "method": "iterative",
+    "solvable": true,
+    "answer": "(9 - 7) * (7 + 5)",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 1,
+    "api_calls": 1,
+    "latency_s": 0.44784733303822577,
+    "failure_category": null,
+    "input_tokens": 90,
+    "cached_input_tokens": 0,
+    "output_tokens": 14,
+    "estimated_cost_usd": 5.84e-05,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(9 - 7) * (7 + 5)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.4446985409595072,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 5.84e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "1124",
+    "digits": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "method": "search",
+    "solvable": false,
+    "answer": "IMPOSSIBLE",
+    "correct": true,
+    "first_correct": true,
+    "iterations": 1,
+    "api_calls": 0,
+    "latency_s": 0.004427709034644067,
+    "failure_category": null,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "IMPOSSIBLE",
+        "status": "completed",
+        "model": "local-search",
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 0.004427709034644067,
+        "correct": true,
+        "failure_category": null,
+        "estimated_cost_usd": 0.0
+      }
+    ]
+  },
+  {
+    "puzzle_id": "1124",
+    "digits": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "method": "reflection",
+    "solvable": false,
+    "answer": "(4 * (2 + 1)) - 1",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 1.1645633749431,
+    "failure_category": "wrong_value",
+    "input_tokens": 211,
+    "cached_input_tokens": 0,
+    "output_tokens": 26,
+    "estimated_cost_usd": 0.000126,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(4 * (2 + 1)) - 1",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.6340051669394597,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 5.68e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(4 * (2 + 1)) - 1",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 121,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.5266578330192715,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 6.92e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "1124",
+    "digits": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "method": "direct",
+    "solvable": false,
+    "answer": "(4 / (1 - 1/2)) * 1",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 1,
+    "api_calls": 1,
+    "latency_s": 0.5898232500767335,
+    "failure_category": "wrong_digits",
+    "input_tokens": 90,
+    "cached_input_tokens": 0,
+    "output_tokens": 15,
+    "estimated_cost_usd": 6e-05,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(4 / (1 - 1/2)) * 1",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 15,
+        "latency_s": 0.5865441659698263,
+        "correct": false,
+        "failure_category": "wrong_digits",
+        "estimated_cost_usd": 6e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "1124",
+    "digits": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "method": "tool",
+    "solvable": false,
+    "answer": "(4 * (2 + 1 + 1))",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 2,
+    "api_calls": 2,
+    "latency_s": 1.0245922909816727,
+    "failure_category": "wrong_value",
+    "input_tokens": 227,
+    "cached_input_tokens": 0,
+    "output_tokens": 26,
+    "estimated_cost_usd": 0.00013240000000000002,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(4 * (2 + 1)) - 1",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.5347895000595599,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 5.68e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(4 * (2 + 1 + 1))",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 137,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.48392895807046443,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 7.560000000000001e-05
+      }
+    ]
+  },
+  {
+    "puzzle_id": "1124",
+    "digits": [
+      1,
+      1,
+      2,
+      4
+    ],
+    "method": "iterative",
+    "solvable": false,
+    "answer": "(4 * 2 * (1 + 1))",
+    "correct": false,
+    "first_correct": false,
+    "iterations": 4,
+    "api_calls": 4,
+    "latency_s": 2.2908878329908475,
+    "failure_category": "wrong_value",
+    "input_tokens": 594,
+    "cached_input_tokens": 0,
+    "output_tokens": 53,
+    "estimated_cost_usd": 0.00032240000000000003,
+    "attempts": [
+      {
+        "iteration": 1,
+        "answer": "(4 * (2 + 1)) - 1",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 90,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.5725041249534115,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 5.68e-05
+      },
+      {
+        "iteration": 2,
+        "answer": "(4 * (2 + 1 + 1))",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 137,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.47618091700132936,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 7.560000000000001e-05
+      },
+      {
+        "iteration": 3,
+        "answer": "(4 * 2) * (1 + 1)",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 168,
+        "cached_input_tokens": 0,
+        "output_tokens": 14,
+        "latency_s": 0.7104921250138432,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 8.960000000000001e-05
+      },
+      {
+        "iteration": 4,
+        "answer": "(4 * 2 * (1 + 1))",
+        "status": "completed",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "input_tokens": 199,
+        "cached_input_tokens": 0,
+        "output_tokens": 13,
+        "latency_s": 0.518347250064835,
+        "correct": false,
+        "failure_category": "wrong_value",
+        "estimated_cost_usd": 0.0001004
+      }
+    ]
+  }
+]
